@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Artichaut.ApiClient.Tests/Artichaut.ApiClient.Tests.csproj" />
+  <Project Path="Artichaut.ApiClient/Artichaut.ApiClient.csproj" />
+  <Project Path="Artichaut.Console/Artichaut.Console.csproj" />
+</Solution>
