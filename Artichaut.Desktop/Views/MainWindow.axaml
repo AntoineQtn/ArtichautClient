@@ -1,0 +1,27 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:Artichaut.Desktop.ViewModels"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="380" d:DesignHeight="320"
+        x:Class="Artichaut.Desktop.Views.MainWindow"
+        x:DataType="vm:MainWindowViewModel"
+        Title="Artichaut — Connexion" Width="380" Height="320"
+        CanResize="False" WindowStartupLocation="CenterScreen">
+
+    <StackPanel Margin="32" Spacing="12" VerticalAlignment="Center">
+        <TextBlock Text="Connexion" FontSize="22" FontWeight="SemiBold"/>
+
+        <TextBox Watermark="Identifiant" Text="{Binding Username}"/>
+
+        <TextBox Watermark="Mot de passe" PasswordChar="•" Text="{Binding Password}"/>
+
+        <Button Content="Se connecter"
+                HorizontalAlignment="Stretch"
+                HorizontalContentAlignment="Center"
+                IsEnabled="{Binding !IsBusy}"
+                Command="{Binding LoginCommand}"/>
+
+        <TextBlock Text="{Binding StatusMessage}" TextWrapping="Wrap"/>
+    </StackPanel>
+</Window>
